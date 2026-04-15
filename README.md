@@ -1,2 +1,2 @@
-# DecodeLabs-internships
+# DecodeLabs-Tasks
 Internship tasks
